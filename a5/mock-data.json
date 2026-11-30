@@ -1,0 +1,1467 @@
+{
+    "data": [
+        {
+            "id": 1096,
+            "name": "Veggie Pizza Loaded",
+            "description": "A flavorful vegetarian pizza loaded with fresh vegetables and classic Italian herbs, perfect for a delicious homemade meal.",
+            "difficulty": "easy",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free",
+                "vegetarian"
+            ],
+            "servings": 2,
+            "prep_time": 15,
+            "cook_time": 15,
+            "calories_per_serving": 450,
+            "protein": 18,
+            "instructions": [
+                "Preheat the oven to 220 degrees Celsius (430 degrees Fahrenheit).",
+                "Roll out the pizza dough on a floured surface to the desired thickness and place it on a pizza stone or baking tray.",
+                "Spread the tomato sauce evenly over the dough, leaving a small border around the edges.",
+                "Sprinkle the shredded Mozzarella cheese over the sauce.",
+                "Evenly distribute the sliced bell pepper, sliced red onion, sliced black olives, sliced mushrooms, and sliced tomato over the cheese layer.",
+                "Add spinach leaves and small pieces of artichoke heart on top of the vegetables.",
+                "Drizzle olive oil over the pizza and season with dried oregano, dried basil, salt, and pepper.",
+                "Bake the pizza in the preheated oven for 12 to 15 minutes or until the crust is golden and the cheese is bubbly and slightly browned.",
+                "Remove the pizza from the oven and sprinkle fresh chopped basil over the top.",
+                "Slice and serve hot."
+            ],
+            "ingredients": [
+                {
+                    "id": 2,
+                    "name": "Mushroom",
+                    "category": "vegetable",
+                    "quantity": 5,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 10,
+                    "name": "Tomato",
+                    "category": "fruit",
+                    "quantity": 0.5,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 33,
+                    "name": "Red onion",
+                    "category": "vegetable",
+                    "quantity": 0.5,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 113,
+                    "name": "Bell pepper",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 179,
+                    "name": "Pizza dough",
+                    "category": "grain",
+                    "quantity": 250,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 180,
+                    "name": "Mozzarella",
+                    "category": "dairy",
+                    "quantity": 150,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 279,
+                    "name": "Basil",
+                    "category": "herb",
+                    "quantity": 5,
+                    "unit": "leaf",
+                    "optional": false
+                },
+                {
+                    "id": 307,
+                    "name": "Tomato sauce",
+                    "category": "condiment",
+                    "quantity": 100,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 341,
+                    "name": "Spinach",
+                    "category": "vegetable",
+                    "quantity": 30,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 503,
+                    "name": "Black olive",
+                    "category": "fruit",
+                    "quantity": 10,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 975,
+                    "name": "Artichoke heart",
+                    "category": "vegetable",
+                    "quantity": 50,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 3296,
+            "name": "Vermicelli with Tomato Sauce",
+            "description": "A simple and classic dish featuring vermicelli pasta tossed in a flavorful homemade tomato sauce with herbs. This vegan and vegetarian-friendly recipe is easy to prepare and perfect for a quick meal.",
+            "difficulty": "easy",
+            "meal_type": "main",
+            "cuisine": "italian",
+            "dietary_tags": [
+                "vegetarian",
+                "vegan",
+                "nut_free"
+            ],
+            "servings": 2,
+            "prep_time": 10,
+            "cook_time": 20,
+            "calories_per_serving": 350,
+            "protein": 8,
+            "instructions": [
+                "Bring a large pot of salted water to a boil. Add vermicelli and cook according to package instructions until al dente.",
+                "While the vermicelli cooks, heat olive oil in a large skillet over medium heat.",
+                "Add chopped onion and minced garlic to the skillet and saut\u00e9 until translucent and fragrant, about 3-4 minutes.",
+                "Stir in canned crushed tomato, tomato paste, dried oregano, dried basil, salt, and black pepper.",
+                "Simmer the tomato sauce over low heat for 10-15 minutes, stirring occasionally.",
+                "Drain the cooked vermicelli and add it to the skillet with the tomato sauce. Toss gently to combine and heat through for 1-2 minutes.",
+                "Remove from heat and garnish with fresh basil leaves before serving."
+            ],
+            "ingredients": [
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 114,
+                    "name": "Tomato paste",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 232,
+                    "name": "Crushed tomato",
+                    "category": "vegetable",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 279,
+                    "name": "Basil",
+                    "category": "herb",
+                    "quantity": 4,
+                    "unit": "leaf",
+                    "optional": true
+                },
+                {
+                    "id": 1978,
+                    "name": "Vermicelli",
+                    "category": "grain",
+                    "quantity": 200,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 3316,
+            "name": "Vegetable Lasagna",
+            "description": "Vegetable lasagna is a hearty Italian casserole layered with tender lasagna noodles, a medley of saut\u00e9ed vegetables, rich tomato sauce, creamy ricotta, and melted Mozzarella cheese, perfect for a comforting vegetarian meal.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "italian",
+            "dietary_tags": [
+                "vegetarian",
+                "nut_free"
+            ],
+            "servings": 6,
+            "prep_time": 30,
+            "cook_time": 55,
+            "calories_per_serving": 390,
+            "protein": 22,
+            "instructions": [
+                "Preheat the oven to 180\u00b0C (350\u00b0F).",
+                "In a large skillet, heat olive oil over medium heat and saut\u00e9 chopped onion and minced garlic until translucent.",
+                "Add sliced zucchini, chopped bell pepper, sliced mushrooms, and chopped spinach to the skillet. Cook until vegetables are tender, about 5-7 minutes.",
+                "Stir in canned diced tomato, tomato paste, dried oregano, dried basil, salt, and pepper. Simmer the sauce for 10 minutes, stirring occasionally.",
+                "In a bowl, combine ricotta cheese, beaten egg, chopped fresh basil, and a pinch of salt.",
+                "Spread a thin layer of vegetable tomato sauce at the bottom of a baking dish.",
+                "Cover the sauce with a layer of lasagna noodles (no-boil or boiled according to package instructions).",
+                "Spread a portion of the ricotta mixture evenly over the noodles, then spoon some vegetable sauce over the ricotta, and sprinkle with shredded Mozzarella cheese.",
+                "Repeat layering noodles, ricotta mixture, vegetable sauce, and Mozzarella cheese until all ingredients are used, finishing with a layer of Mozzarella cheese on top.",
+                "Cover the baking dish with aluminum foil and bake for 30 minutes.",
+                "Remove the foil and bake for an additional 10-15 minutes until the cheese is golden and bubbly.",
+                "Let the lasagna rest for 10 minutes before slicing and serving."
+            ],
+            "ingredients": [
+                {
+                    "id": 2,
+                    "name": "Mushroom",
+                    "category": "vegetable",
+                    "quantity": 150,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 29,
+                    "name": "Egg",
+                    "category": "egg",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 3,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 113,
+                    "name": "Bell pepper",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 114,
+                    "name": "Tomato paste",
+                    "category": "condiment",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 180,
+                    "name": "Mozzarella",
+                    "category": "dairy",
+                    "quantity": 250,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 279,
+                    "name": "Basil",
+                    "category": "herb",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 341,
+                    "name": "Spinach",
+                    "category": "vegetable",
+                    "quantity": 100,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 486,
+                    "name": "Zucchini",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 492,
+                    "name": "Lasagna noodle",
+                    "category": "grain",
+                    "quantity": 9,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 548,
+                    "name": "Canned diced tomato",
+                    "category": "vegetable",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 1947,
+                    "name": "Ricotta",
+                    "category": "dairy",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 148,
+            "name": "Italian American Meatballs",
+            "description": "Italian American meatballs are rich and flavorful, combining beef and pork with herbs and cheese, cooked in a classic tomato sauce and commonly served with pasta.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free"
+            ],
+            "servings": 6,
+            "prep_time": 25,
+            "cook_time": 55,
+            "calories_per_serving": 450,
+            "protein": 30,
+            "instructions": [
+                "In a large bowl, combine ground beef, ground pork, bread crumbs, grated Parmesan cheese, chopped parsley, minced garlic, beaten egg, milk, salt, and black pepper.",
+                "Mix all ingredients gently until just combined, being careful not to overwork the mixture to keep the meatballs tender.",
+                "Shape the mixture into meatballs about 1.5 inches in diameter and place them on a plate or tray.",
+                "Heat olive oil in a large skillet over medium heat.",
+                "Add the meatballs to the skillet and cook, turning occasionally, until browned on all sides but not fully cooked through, about 7-10 minutes.",
+                "Remove meatballs from the skillet and set aside.",
+                "In the same skillet, add chopped onion and cook until translucent.",
+                "Add crushed tomatoes, tomato paste, dried oregano, dried basil, salt, sugar, and black pepper to the skillet.",
+                "Simmer the sauce for 15 minutes to blend flavors.",
+                "Return the meatballs to the skillet, gently nestling them into the sauce.",
+                "Cover and simmer on low heat for another 20-25 minutes until meatballs are cooked through and sauce thickens.",
+                "Serve meatballs and sauce hot over cooked spaghetti or your choice of pasta.",
+                "Garnish with additional grated Parmesan and chopped parsley if desired."
+            ],
+            "ingredients": [
+                {
+                    "id": 1,
+                    "name": "Ground beef",
+                    "category": "meat",
+                    "quantity": 450,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 0.5,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 29,
+                    "name": "Egg",
+                    "category": "egg",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 53,
+                    "name": "Breadcrumb",
+                    "category": "grain",
+                    "quantity": 237,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 64,
+                    "name": "Milk",
+                    "category": "dairy",
+                    "quantity": 59,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 96,
+                    "name": "Parsley",
+                    "category": "herb",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 114,
+                    "name": "Tomato paste",
+                    "category": "condiment",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 122,
+                    "name": "Ground pork",
+                    "category": "meat",
+                    "quantity": 450,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 128,
+                    "name": "Sugar",
+                    "category": "sweetener",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 191,
+                    "name": "Parmesan",
+                    "category": "dairy",
+                    "quantity": 118,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 232,
+                    "name": "Crushed tomato",
+                    "category": "vegetable",
+                    "quantity": 800,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 350,
+            "name": "Lasagna Meat Sauce",
+            "description": "A rich and flavorful meat sauce made with ground beef and tomato for classic lasagna.",
+            "difficulty": "easy",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "dairy_free",
+                "gluten_free",
+                "nut_free"
+            ],
+            "servings": 4,
+            "prep_time": 10,
+            "cook_time": 25,
+            "calories_per_serving": 350,
+            "protein": 25,
+            "instructions": [
+                "Heat olive oil in a large pan over medium heat.",
+                "Add chopped onion and minced garlic, cook until softened and fragrant.",
+                "Add ground beef to the pan, cook until browned and no longer pink, breaking it up with a spoon.",
+                "Pour in canned tomato sauce and canned crushed tomato, stir to combine.",
+                "Add dried oregano, dried basil, salt, and black pepper to the sauce.",
+                "Reduce heat to low and let the sauce simmer for 20 minutes, stirring occasionally.",
+                "Taste and adjust seasoning if needed before using in lasagna."
+            ],
+            "ingredients": [
+                {
+                    "id": 1,
+                    "name": "Ground beef",
+                    "category": "meat",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 232,
+                    "name": "Crushed tomato",
+                    "category": "vegetable",
+                    "quantity": 400,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 307,
+                    "name": "Tomato sauce",
+                    "category": "condiment",
+                    "quantity": 400,
+                    "unit": "ml",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 371,
+            "name": "American Spaghetti Bolognese",
+            "description": "American-style spaghetti Bolognese is a hearty and comforting pasta dish featuring ground beef in a rich tomato-based sauce seasoned with herbs, served over spaghetti.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free"
+            ],
+            "servings": 4,
+            "prep_time": 15,
+            "cook_time": 40,
+            "calories_per_serving": 550,
+            "protein": 30,
+            "instructions": [
+                "Heat olive oil in a large skillet over medium heat.",
+                "Add chopped onion, carrot, and celery; saut\u00e9 until vegetables are soft.",
+                "Add minced garlic and cook for another minute until fragrant.",
+                "Add ground beef to the skillet and cook until browned, breaking it apart with a spoon.",
+                "Pour in tomato sauce and crushed tomatoes, stirring to combine.",
+                "Season with dried oregano, dried basil, salt, and black pepper.",
+                "Reduce heat to low and let the sauce simmer for about 30 minutes, stirring occasionally.",
+                "While the sauce simmers, bring a large pot of salted water to a boil.",
+                "Add spaghetti to the boiling water and cook according to package instructions until al dente.",
+                "Drain the spaghetti and return it to the pot.",
+                "Serve the spaghetti topped with the Bolognese sauce and garnish with grated Parmesan cheese if desired."
+            ],
+            "ingredients": [
+                {
+                    "id": 1,
+                    "name": "Ground beef",
+                    "category": "meat",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 151,
+                    "name": "Carrot",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 182,
+                    "name": "Celery",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 191,
+                    "name": "Parmesan",
+                    "category": "dairy",
+                    "quantity": 50,
+                    "unit": "g",
+                    "optional": true
+                },
+                {
+                    "id": 232,
+                    "name": "Crushed tomato",
+                    "category": "vegetable",
+                    "quantity": 400,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 281,
+                    "name": "Spaghetti",
+                    "category": "grain",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 307,
+                    "name": "Tomato sauce",
+                    "category": "condiment",
+                    "quantity": 400,
+                    "unit": "ml",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 373,
+            "name": "Classic American Lasagna",
+            "description": "Classic American lasagna featuring layers of seasoned ground beef, tomato sauce, creamy ricotta, Mozzarella, and Parmesan cheeses baked between tender pasta sheets for a hearty and comforting meal.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free"
+            ],
+            "servings": 6,
+            "prep_time": 30,
+            "cook_time": 55,
+            "calories_per_serving": 550,
+            "protein": 35,
+            "instructions": [
+                "Preheat the oven to 180\u00b0C (350\u00b0F).",
+                "In a large skillet, heat olive oil over medium heat and saut\u00e9 chopped onion and garlic until translucent.",
+                "Add ground beef to the skillet and cook until browned, breaking it up with a spoon.",
+                "Stir in tomato sauce, tomato paste, oregano, basil, salt, and pepper. Simmer the sauce for 15 minutes, stirring occasionally.",
+                "In a separate bowl, mix ricotta cheese, beaten egg, and grated Parmesan cheese until well combined.",
+                "Boil lasagna noodles in salted water according to package instructions until al dente. Drain and set aside.",
+                "In a baking dish, spread a thin layer of the meat sauce on the bottom.",
+                "Layer lasagna noodles over the sauce, then spread a layer of the ricotta mixture, followed by shredded Mozzarella cheese, and then meat sauce.",
+                "Repeat the layers two more times, ending with a final layer of noodles topped with meat sauce and shredded Mozzarella cheese.",
+                "Cover the dish with aluminum foil and bake for 25 minutes.",
+                "Remove the foil and bake uncovered for an additional 25 minutes until the cheese is bubbly and golden on top.",
+                "Allow the lasagna to rest for 10 minutes before serving to set.",
+                "Cut into portions and serve warm."
+            ],
+            "ingredients": [
+                {
+                    "id": 1,
+                    "name": "Ground beef",
+                    "category": "meat",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 29,
+                    "name": "Egg",
+                    "category": "egg",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 3,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 114,
+                    "name": "Tomato paste",
+                    "category": "condiment",
+                    "quantity": 140,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 180,
+                    "name": "Mozzarella",
+                    "category": "dairy",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 191,
+                    "name": "Parmesan",
+                    "category": "dairy",
+                    "quantity": 100,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 307,
+                    "name": "Tomato sauce",
+                    "category": "condiment",
+                    "quantity": 680,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 492,
+                    "name": "Lasagna noodle",
+                    "category": "grain",
+                    "quantity": 12,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 1947,
+                    "name": "Ricotta",
+                    "category": "dairy",
+                    "quantity": 450,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 391,
+            "name": "Eggplant Parmesan Pasta",
+            "description": "Eggplant Parmesan Pasta is a comforting Italian-inspired dish combining roasted eggplant with rich tomato sauce and melted cheeses served over pasta.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free",
+                "vegetarian"
+            ],
+            "servings": 4,
+            "prep_time": 15,
+            "cook_time": 35,
+            "calories_per_serving": 450,
+            "protein": 18,
+            "instructions": [
+                "Preheat the oven to 200 degrees Celsius (400 degrees Fahrenheit).",
+                "Slice the eggplant into 1 cm thick slices and lay them on a baking tray lined with parchment paper. Lightly brush both sides with olive oil and sprinkle with salt and pepper.",
+                "Roast the eggplant slices in the oven for about 20 minutes, flipping halfway, until tender and golden.",
+                "Meanwhile, cook the pasta in a large pot of salted boiling water according to package instructions until al dente. Drain and set aside.",
+                "In a large skillet, heat olive oil over medium heat and add minced garlic, cooking until fragrant, about 1 minute.",
+                "Add crushed canned tomato and stir in salt, pepper, dried oregano, and dried basil. Simmer the sauce for 10 minutes to develop flavors.",
+                "Chop the roasted eggplant into bite-sized pieces and add them to the skillet with the tomato sauce. Stir to combine and heat through.",
+                "Add the cooked pasta to the sauce and toss gently to coat everything evenly.",
+                "Serve the pasta topped with shredded Mozzarella cheese, grated Parmesan cheese, and fresh basil leaves as garnish."
+            ],
+            "ingredients": [
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 3,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 180,
+                    "name": "Mozzarella",
+                    "category": "dairy",
+                    "quantity": 150,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 191,
+                    "name": "Parmesan",
+                    "category": "dairy",
+                    "quantity": 50,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 279,
+                    "name": "Basil",
+                    "category": "herb",
+                    "quantity": 5,
+                    "unit": "leaf",
+                    "optional": true
+                },
+                {
+                    "id": 442,
+                    "name": "Pasta",
+                    "category": "grain",
+                    "quantity": 300,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 507,
+                    "name": "Eggplant",
+                    "category": "vegetable",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 508,
+                    "name": "Canned tomato",
+                    "category": "fruit",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 594,
+            "name": "California Pizza with Goat Cheese",
+            "description": "California pizza with goat cheese features a fresh twist on traditional pizza by incorporating creamy goat cheese along with avocado, spinach, and fresh vegetables for a flavorful and colorful dish.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free",
+                "vegetarian"
+            ],
+            "servings": 4,
+            "prep_time": 20,
+            "cook_time": 15,
+            "calories_per_serving": 320,
+            "protein": 15,
+            "instructions": [
+                "Preheat the oven to 220\u00b0C (425\u00b0F).",
+                "Roll out the pizza dough on a floured surface to your desired thickness and place it on a pizza stone or baking sheet.",
+                "Spread a thin layer of tomato sauce evenly over the dough, leaving a small border around the edges.",
+                "Sprinkle the shredded Mozzarella cheese over the sauce.",
+                "Distribute slices of goat cheese evenly on the pizza.",
+                "Add thinly sliced red onion, sliced avocado, and halved cherry tomato on top of the cheeses.",
+                "Scatter fresh spinach leaves evenly across the pizza.",
+                "Drizzle olive oil over the ingredients and sprinkle with salt and black pepper to taste.",
+                "Bake the pizza in the preheated oven for 12 to 15 minutes, or until the crust is golden and the cheese is melted and bubbly.",
+                "Remove from the oven and let cool for a few minutes.",
+                "Garnish with fresh basil leaves before slicing and serving."
+            ],
+            "ingredients": [
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 33,
+                    "name": "Red onion",
+                    "category": "vegetable",
+                    "quantity": 0.5,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 34,
+                    "name": "Avocado",
+                    "category": "fruit",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 179,
+                    "name": "Pizza dough",
+                    "category": "grain",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 180,
+                    "name": "Mozzarella",
+                    "category": "dairy",
+                    "quantity": 150,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 279,
+                    "name": "Basil",
+                    "category": "herb",
+                    "quantity": 5,
+                    "unit": "leaf",
+                    "optional": false
+                },
+                {
+                    "id": 307,
+                    "name": "Tomato sauce",
+                    "category": "condiment",
+                    "quantity": 100,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 341,
+                    "name": "Spinach",
+                    "category": "vegetable",
+                    "quantity": 50,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 394,
+                    "name": "Goat cheese",
+                    "category": "dairy",
+                    "quantity": 100,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 487,
+                    "name": "Cherry tomato",
+                    "category": "fruit",
+                    "quantity": 10,
+                    "unit": "piece",
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "id": 1071,
+            "name": "American Style Spaghetti Bolognese",
+            "description": "American style spaghetti Bolognese, a rich and hearty meat sauce served over spaghetti, featuring classic vegetables and Italian herbs with a slight American twist.",
+            "difficulty": "medium",
+            "meal_type": "main",
+            "cuisine": "american",
+            "dietary_tags": [
+                "nut_free"
+            ],
+            "servings": 4,
+            "prep_time": 15,
+            "cook_time": 35,
+            "calories_per_serving": 550,
+            "protein": 35,
+            "instructions": [
+                "Heat olive oil in a large skillet over medium heat.",
+                "Add chopped onion, carrot, and celery, and saut\u00e9 until softened.",
+                "Add minced garlic and cook for 1 minute until fragrant.",
+                "Add ground beef and cook until browned, breaking it up with a spoon.",
+                "Pour in canned tomato and tomato paste, stir well to combine.",
+                "Add dried oregano, dried basil, salt, and pepper, then stir.",
+                "Pour in beef broth and bring the mixture to a simmer.",
+                "Reduce heat to low and let the sauce simmer uncovered for 30 minutes, stirring occasionally.",
+                "While sauce simmers, cook spaghetti in salted boiling water according to package instructions until al dente.",
+                "Drain spaghetti and return to pot.",
+                "Stir some grated Parmesan cheese and butter into the spaghetti for extra flavor (optional).",
+                "Serve spaghetti topped with the Bolognese sauce and garnish with fresh parsley and more Parmesan cheese."
+            ],
+            "ingredients": [
+                {
+                    "id": 1,
+                    "name": "Ground beef",
+                    "category": "meat",
+                    "quantity": 500,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 5,
+                    "name": "Olive oil",
+                    "category": "oil",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 6,
+                    "name": "Salt",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 7,
+                    "name": "Black pepper",
+                    "category": "condiment",
+                    "quantity": 1,
+                    "unit": "pinch",
+                    "optional": false
+                },
+                {
+                    "id": 11,
+                    "name": "Onion",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 25,
+                    "name": "Butter",
+                    "category": "dairy",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": true
+                },
+                {
+                    "id": 37,
+                    "name": "Garlic",
+                    "category": "vegetable",
+                    "quantity": 2,
+                    "unit": "clove",
+                    "optional": false
+                },
+                {
+                    "id": 96,
+                    "name": "Parsley",
+                    "category": "herb",
+                    "quantity": 1,
+                    "unit": "tbsp",
+                    "optional": true
+                },
+                {
+                    "id": 101,
+                    "name": "Dried oregano",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 114,
+                    "name": "Tomato paste",
+                    "category": "condiment",
+                    "quantity": 2,
+                    "unit": "tbsp",
+                    "optional": false
+                },
+                {
+                    "id": 115,
+                    "name": "Beef broth",
+                    "category": "other",
+                    "quantity": 250,
+                    "unit": "ml",
+                    "optional": false
+                },
+                {
+                    "id": 151,
+                    "name": "Carrot",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 182,
+                    "name": "Celery",
+                    "category": "vegetable",
+                    "quantity": 1,
+                    "unit": "piece",
+                    "optional": false
+                },
+                {
+                    "id": 191,
+                    "name": "Parmesan",
+                    "category": "dairy",
+                    "quantity": 50,
+                    "unit": "g",
+                    "optional": true
+                },
+                {
+                    "id": 234,
+                    "name": "Dried basil",
+                    "category": "spice",
+                    "quantity": 1,
+                    "unit": "tsp",
+                    "optional": false
+                },
+                {
+                    "id": 281,
+                    "name": "Spaghetti",
+                    "category": "grain",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                },
+                {
+                    "id": 508,
+                    "name": "Canned tomato",
+                    "category": "fruit",
+                    "quantity": 400,
+                    "unit": "g",
+                    "optional": false
+                }
+            ]
+        }
+    ],
+    "links": {
+        "first": "https:\/\/recipeapi.io\/api\/v1\/recipes?ingredients=tomato%2Cbasil&page=1",
+        "last": "https:\/\/recipeapi.io\/api\/v1\/recipes?ingredients=tomato%2Cbasil&page=358",
+        "prev": null,
+        "next": "https:\/\/recipeapi.io\/api\/v1\/recipes?ingredients=tomato%2Cbasil&page=2"
+    },
+    "meta": {
+        "current_page": 1,
+        "last_page": 358,
+        "path": "https:\/\/recipeapi.io\/api\/v1\/recipes",
+        "per_page": 10,
+        "total": 3573,
+        "language": "en"
+    }
+}

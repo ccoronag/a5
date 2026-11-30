@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 const API_KEY = import.meta.env.VITE_API_KEY;
 let nextId = 0;
@@ -35,8 +35,6 @@ function App() {
     nextId++;
     
   }
-
-  // getRecipes();
 
   return (
     <>
