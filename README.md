@@ -26,6 +26,7 @@ React
 - https://developer.mozilla.org/en-US/docs/Web/API/HTMLSelectElement
 - https://www.w3schools.com/tags/tag_select.asp
 - https://react.dev/learn/updating-arrays-in-state
+- https://www.toptal.com/designers/htmlarrows/symbols/
 
 Sample AI Queries:
 - "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js"

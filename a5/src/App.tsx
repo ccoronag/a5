@@ -42,7 +42,7 @@ function App() {
       ...ingredients,
       { id: nextId++, name: ingredient}
     ]);
-    nextId++;
+    // nextId++;
     
   }
 
@@ -61,7 +61,7 @@ function App() {
         </div>
         <form>
           <div id="dropdowns">
-            <div id="cuisine-dropdown">
+            <div id="cuisine-dropdown" className="dropdown">
               <label>Cuisine</label>
               <select id="cuisines">
                 <option value="">Any</option>
@@ -73,7 +73,7 @@ function App() {
                 <option value="mexican">Mexican</option>
               </select>
             </div>
-            <div id="difficulty-dropdown">
+            <div id="difficulty-dropdown" className="dropdown">
               <label>Difficulty</label>
               <select id="difficulties">
                 <option value="">Any</option>
@@ -83,36 +83,31 @@ function App() {
               </select>
             </div>
           </div>
-          <input type='text' id="ingredient-text-box" value={ingredient} onChange={e => setIngredient(e.target.value)}></input>
-          <button type='button' onClick={() => addIngredient()}>
-          Add Ingredient
-          </button>
-          <button 
-            id="submit_search"
-            type='button'
-            onClick={() => goToResults()}
-            >
-            Find a Recipe
-          </button>
-          <ul>
+          <div id="search-box">
+            <input type='text' id="ingredient-text-box" value={ingredient} onChange={e => setIngredient(e.target.value)}></input>
+            <a className="button" onClick={() => addIngredient()}>
+            Add Ingredient
+            </a>
+          </div>
+          
+          <ul id="ingredients-list">
             {ingredients.map(i => (
               <li key={i.id}>
-                {i.name}
-                <button type="button" onClick={() => deleteIngredient(i)}>
-                  Delete
-                </button>
+                &#10059; {i.name}
+                <a className='removeButton' onClick={() => deleteIngredient(i)}>
+                  &#x2715;
+                </a>
               </li>
             ))}
           </ul>
+          <a 
+            id="submit_search"
+            className='button'
+            onClick={() => goToResults()}
+            >
+            Find a Recipe
+          </a>
         </form>
-        
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
       </section>
     </>
   )
