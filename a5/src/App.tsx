@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import './App.css'
+import { useNavigate } from 'react-router-dom';
 
-const API_KEY = "";
+const API_KEY = import.meta.env.VITE_API_KEY;
 let nextId = 0;
 
 function App() {
@@ -10,6 +11,8 @@ function App() {
   // const [difficultyString, setDifficulty] = useState("");
   const [ingredients, setIngredients] = useState([]);
   const [ingredient, setIngredient] = useState("");
+
+  const navigate = useNavigate();
 
   function goToResults() {
     const params = new URLSearchParams();
@@ -20,8 +23,7 @@ function App() {
       ingredients_query += item.name + ",";
     });
     params.append("ingredients", ingredients_query.slice(0, ingredients_query.length - 1));
-    window.location.href = `/search?${params.toString()}`;
-    
+    navigate(`/results?${params.toString()}`);
   }
 
   function addIngredient() {
