@@ -16,14 +16,24 @@ function App() {
 
   function goToResults() {
     const params = new URLSearchParams();
-    params.append("cuisine", document.getElementById("cuisines").value);
-    params.append("difficulty", document.getElementById("difficulties").value);
-    let ingredients_query = "";
-    ingredients.forEach((item) => {
-      ingredients_query += item.name + ",";
-    });
-    params.append("ingredients", ingredients_query.slice(0, ingredients_query.length - 1));
-    navigate(`/results?${params.toString()}`);
+    if (document.getElementById("cuisines").value) {
+      params.append("cuisine", document.getElementById("cuisines").value);
+    }
+    if (document.getElementById("difficulties").value) {
+      params.append("difficulty", document.getElementById("difficulties").value);
+    }
+    if (ingredients.length > 0) {
+      let ingredients_query = "";
+      ingredients.forEach((item) => {
+        ingredients_query += item.name + ",";
+      });
+      params.append("ingredients", ingredients_query.slice(0, ingredients_query.length - 1));
+    }
+    if (params.size <= 0) {
+      alert("At least one of the search parameters must be changed!");
+    }
+    else navigate(`/results?${params.toString()}`);
+    
   }
 
   function addIngredient() {
@@ -34,6 +44,12 @@ function App() {
     ]);
     nextId++;
     
+  }
+
+  function deleteIngredient(selected_ingredient) {
+    setIngredients(
+      ingredients.filter(i => i.id !== selected_ingredient.id)
+    );
   }
 
   return (
@@ -48,6 +64,7 @@ function App() {
             <div id="cuisine-dropdown">
               <label>Cuisine</label>
               <select id="cuisines">
+                <option value="">Any</option>
                 <option value="american">American</option>
                 <option value="chinese">Chinese</option>
                 <option value="french">French</option>
@@ -57,8 +74,9 @@ function App() {
               </select>
             </div>
             <div id="difficulty-dropdown">
-              <label>Cuisine</label>
+              <label>Difficulty</label>
               <select id="difficulties">
+                <option value="">Any</option>
                 <option value="hard">Hard</option>
                 <option value="medium">Medium</option>
                 <option value="hard">Easy</option>
@@ -80,11 +98,7 @@ function App() {
             {ingredients.map(i => (
               <li key={i.id}>
                 {i.name}
-                <button onClick={() => {
-                  setIngredients(
-                    ingredients.filter(item => i.id !== item.id)
-                  );
-                }}>
+                <button type="button" onClick={() => deleteIngredient(i)}>
                   Delete
                 </button>
               </li>
