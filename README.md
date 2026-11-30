@@ -8,7 +8,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 ## Project Basics
 1. What framework(s) did you use?
-
+React
 
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
@@ -20,7 +20,15 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 
 4. What online resources did you consult when completing this assignment? List specific URLs, and cite example queries given to any AI tools.
+- https://recipeapi.io/docs/resources/recipes/
+- https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch
+- https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+- https://developer.mozilla.org/en-US/docs/Web/API/HTMLSelectElement
+- https://www.w3schools.com/tags/tag_select.asp
+- https://react.dev/learn/updating-arrays-in-state
 
+Sample AI Queries:
+- "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js"
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
