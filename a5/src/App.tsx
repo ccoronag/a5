@@ -78,7 +78,16 @@ function App() {
           </button>
           <ul>
             {ingredients.map(i => (
-              <li key={i.id}>{i.name}</li>
+              <li key={i.id}>
+                {i.name}
+                <button onClick={() => {
+                  setIngredients(
+                    ingredients.filter(item => i.id !== item.id)
+                  );
+                }}>
+                  Delete
+                </button>
+              </li>
             ))}
           </ul>
         </form>
