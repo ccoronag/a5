@@ -37,6 +37,7 @@
 
 h1 {
   color: black;
+  font-size: 500%;
 }
 
 p {
@@ -63,15 +64,19 @@ p {
 }
 
 form {
-  outline: 1px solid rgb(255, 255, 255);
-  background-color: rgba(0, 0, 0, 0.486);
-  height: 35%;
+  /* outline: 1px solid rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0.486); */
+  min-height: 40%;
+  height: auto;
   width: 60%;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
   /* text-align: center; */
   align-items: center;
+  @media (max-width: 1024px) {
+    width: 100%;
+  }
 }
 
 #dropdowns {
@@ -87,14 +92,36 @@ form {
   justify-content: center;
   align-items: center;
   padding: 20px;
+  color: black;
+}
+
+.dropdown label {
+  font-size: 140%;
+}
+
+.dropdown select {
+  padding: 15px;
+  border-radius: 10px;
 }
 
 #search-box {
-  width: 100%;
+  width: 60%;
   display: flex;
-  /* outline: 1px solid red; */
+  outline: 3px solid rgb(255, 255, 255);
+  border-radius: 50px;
+  background-color: rgba(0, 0, 0, 0.767);
+  padding: 20px 0 20px 0;
   display: flex;
   justify-content: space-evenly;
+  @media (max-width: 1024px) {
+    width: 80%;
+    padding: 10px 0 10px 0;
+  }
+}
+
+#ingredient-text-box {
+  width: 70%;
+  background-color: transparent;
 }
 
 #ingredients-list {
