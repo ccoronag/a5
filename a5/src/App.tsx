@@ -84,9 +84,9 @@ function App() {
             </div>
           </div>
           <div id="search-box">
-            <input type='text' id="ingredient-text-box" value={ingredient} onChange={e => setIngredient(e.target.value)}></input>
+            <input placeholder="New ingredient..." type='text' id="ingredient-text-box" value={ingredient} onChange={e => setIngredient(e.target.value)}></input>
             <a className="button" onClick={() => addIngredient()}>
-            Add Ingredient
+            Add
             </a>
           </div>
           
