@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router'
-import { Recipe } from '../data/Recipe'
+import { Recipe } from '../data/Recipe';
+import RecipeCard from '../components/RecipeCard';
 
 const API_KEY = import.meta.env.VITE_API_KEY;
 
@@ -61,25 +62,7 @@ useEffect(() => {
       {error && <p style={{ color: 'red' }}>Error: {error}</p>}
 
       {recipes.map((recipe) => (
-        <div key={recipe.id} className="recipe-card">
-          <h2>{recipe.name}</h2>
-          <p>{recipe.description}</p>
-          <p>
-            <strong>Cuisine:</strong> {recipe.cuisine} |{' '}
-            <strong>Difficulty:</strong> {recipe.difficulty} |{' '}
-            <strong>Total Time:</strong> {recipe.totalTime} mins
-          </p>
-          <h4>Instructions:</h4>
-            {recipe.instructions.map((line: string, index: number) => (
-              <li key={index}>{index + 1}. {line}</li>
-            ))}
-          <h4>Ingredients:</h4>
-          <ul>
-            {recipe.formattedIngredients.map((line: string, index: number) => (
-              <li key={index}>{line}</li>
-            ))}
-          </ul>
-        </div>
+        <RecipeCard key={recipe.id} recipe={recipe}/>
       ))}
     </div>
   );
