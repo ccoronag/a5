@@ -1,11 +1,12 @@
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router'
+import { Recipe } from '../data/Recipe'
 
 const API_KEY = import.meta.env.VITE_API_KEY;
 
 export default function Results() {
   const [searchParams] = useSearchParams();
-  const [recipes, setRecipes] = useState([]);
+  const [recipes, setRecipes] = useState<Recipe[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
@@ -41,7 +42,7 @@ useEffect(() => {
         }
 
         const data = await response.json();
-        setRecipes(data.data);
+        setRecipes(Recipe.fromApiList(data.data));
       } catch (err: any) {
         setError(err.message);
       } finally {
@@ -54,21 +55,32 @@ useEffect(() => {
   
   return (
     <div>
+      <p>Params: {cuisine}|{difficulty}|{ingredients}</p>
       <h1>Recipes</h1>
-      <h2>Params:</h2>
-      <p>Cuisine: {cuisine}</p>
-      <p>Difficulty: {difficulty}</p>
-      <p>Ingredients: {ingredients}</p>
-
       {loading && <p>Loading recipes...</p>}
       {error && <p style={{ color: 'red' }}>Error: {error}</p>}
 
-      {!loading && !error && (
-        <div>
-          <h2>Results:</h2>
-          <pre>{JSON.stringify(recipes, null, 2)}</pre>
+      {recipes.map((recipe) => (
+        <div key={recipe.id} className="recipe-card">
+          <h2>{recipe.name}</h2>
+          <p>{recipe.description}</p>
+          <p>
+            <strong>Cuisine:</strong> {recipe.cuisine} |{' '}
+            <strong>Difficulty:</strong> {recipe.difficulty} |{' '}
+            <strong>Total Time:</strong> {recipe.totalTime} mins
+          </p>
+          <h4>Instructions:</h4>
+            {recipe.instructions.map((line: string, index: number) => (
+              <li key={index}>{index + 1}. {line}</li>
+            ))}
+          <h4>Ingredients:</h4>
+          <ul>
+            {recipe.formattedIngredients.map((line: string, index: number) => (
+              <li key={index}>{line}</li>
+            ))}
+          </ul>
         </div>
-      )}
+      ))}
     </div>
   );
 }

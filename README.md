@@ -1,15 +1,14 @@
 # A5
 ## Authors
-Names: [student names here]
+Names: Carlos Corona-Gonzalez, Diego Nunez
 
-Emails: [student emails here]
+Emails: ccoronag@uci.edu, diegon1@uci.edu
 
 Note: the README template uses the word "app" to mean the "website" OR "mobile app" you build for this project.
 
 ## Project Basics
 1. What framework(s) did you use?
-React
-
+- React
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
 
@@ -30,6 +29,7 @@ React
 
 Sample AI Queries:
 - "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js"
+- Google AI Overview Queries "How to __ in React" (ex. How to use useState hooks in React)
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?
