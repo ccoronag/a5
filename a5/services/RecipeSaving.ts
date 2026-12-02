@@ -2,8 +2,8 @@ import { Recipe } from '../data/Recipe'
 import localforage from 'localforage'
 
 export class RecipeSaving {
-    public userRecipes: Recipe[] = [];
-    private useDefaultValues: boolean = true;
+    public static userRecipes: Recipe[] = [];
+    private useDefaultValues: boolean = false;
 
     constructor() {
         
@@ -11,13 +11,7 @@ export class RecipeSaving {
 
     public async initStorage() {
         let storedRecipes = await localforage.getItem("stored_recipes");
-
-        if (this.useDefaultValues === false && storedRecipes !== null && storedRecipes !== undefined) {
-            console.log("storage loaded data!");
-            this.userRecipes = storedRecipes;
-            // console.log(this.userRecipes);
-        }
-        else {
+        if (this.useDefaultValues === true) {
             const response = await fetch('/mock-data.json');
 
             if (!response.ok) {
@@ -25,15 +19,22 @@ export class RecipeSaving {
             }
 
             const data = await response.json();
-            this.userRecipes = Recipe.fromApiList(data.data);
-            this.userRecipes = await localforage.setItem("stored_recipes", this.userRecipes);
+            RecipeSaving.userRecipes = Recipe.fromApiList(data.data);
+            RecipeSaving.userRecipes = await localforage.setItem("stored_recipes", RecipeSaving.userRecipes);
             console.log("storage loaded default data!");
-            console.log(this.userRecipes);
+            console.log(RecipeSaving.userRecipes);
         }
+        else if (storedRecipes !== null){
+            console.log("storage loaded data!");
+            
+            RecipeSaving.userRecipes = Recipe.fromApiList(storedRecipes);
+            // console.log(this.userRecipes);
+        }
+        
     }
 
-    public async saveRecipe(recipe: Recipe) {
-        if (this.userRecipes.find((item) => { item.id === recipe.id }) === undefined) {
+    public static async saveRecipe(recipe: Recipe) {
+        if (this.userRecipes.find((item) => { item.id === recipe.id; }) !== undefined) {
             alert("This recipe is already in your saved recipes!");
             return;
         }
@@ -41,7 +42,7 @@ export class RecipeSaving {
         this.userRecipes = await localforage.setItem("stored_recipes", this.userRecipes);
     }
 
-    public async removeRecipe(recipe: Recipe) {
+    public static async removeRecipe(recipe: Recipe) {
         this.userRecipes = this.userRecipes.filter((item) => {
             item.id !== recipe.id;
         });

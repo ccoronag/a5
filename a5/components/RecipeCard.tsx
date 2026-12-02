@@ -1,4 +1,5 @@
 import { Recipe } from '../data/Recipe';
+import { RecipeSaving } from '../services/RecipeSaving';
 import './RecipeCard.css';
 
 interface RecipeCardProps {
@@ -10,6 +11,7 @@ export default function RecipeCard({ recipe }: RecipeCardProps) {
     <li className="recipe-card">
       <h2>{recipe.name}</h2>
       <p>{recipe.description}</p>
+      <a onClick={() => RecipeSaving.saveRecipe(recipe)}>Save Recipe</a>
 
       <div className="recipe-meta">
         <span><strong>Cuisine:</strong> {recipe.cuisine}</span>

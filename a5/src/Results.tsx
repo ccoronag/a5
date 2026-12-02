@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router'
 import { Recipe } from '../data/Recipe';
+import { RecipeSaving } from '../services/RecipeSaving';
 import RecipeCard from '../components/RecipeCard';
 
 const API_KEY = import.meta.env.VITE_API_KEY;
@@ -8,6 +9,7 @@ const API_KEY = import.meta.env.VITE_API_KEY;
 export default function Results() {
   const [searchParams] = useSearchParams();
   const [recipes, setRecipes] = useState<Recipe[]>([]);
+  const [savedRecipes, setSavedRecipes] = useState<Recipe[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
@@ -19,6 +21,10 @@ useEffect(() => {
     async function getRecipes() {
       setLoading(true);
       setError(null);
+      const recipeStorage = new RecipeSaving();
+      recipeStorage.initStorage().then(() => {
+          setSavedRecipes(RecipeSaving.userRecipes);
+      });
 
       try {
         const params = new URLSearchParams();

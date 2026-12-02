@@ -11,7 +11,7 @@ export default function Saves() {
     useEffect(() => {
         const recipeStorage = new RecipeSaving();
         recipeStorage.initStorage().then(() => {
-            setRecipes(recipeStorage.userRecipes);
+            setRecipes(RecipeSaving.userRecipes);
         });
     }, []);
 
