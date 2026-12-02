@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import './Results.css'
 import { Recipe } from '../data/Recipe';
 import { RecipeSaving } from '../services/RecipeSaving';
 import RecipeCard from '../components/RecipeCard';
