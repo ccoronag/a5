@@ -21,7 +21,7 @@ export default function Saves() {
         <section>
             <h1>Your Saved Recipes</h1>
             {savedRecipes.map((recipe) => (
-                <RecipeCard key={recipe.id} recipe={recipe}/>
+                <RecipeCard key={recipe.id} recipe={recipe} results_page={false}/>
             ))}
         </section>
     );

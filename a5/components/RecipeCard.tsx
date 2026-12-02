@@ -4,14 +4,16 @@ import './RecipeCard.css';
 
 interface RecipeCardProps {
   recipe: Recipe;
+  results_page: boolean;
 }
 
-export default function RecipeCard({ recipe }: RecipeCardProps) {
+export default function RecipeCard({ recipe, results_page }: RecipeCardProps) {
   return (
     <li className="recipe-card">
       <h2>{recipe.name}</h2>
       <p>{recipe.description}</p>
-      <a onClick={() => RecipeSaving.saveRecipe(recipe)}>Save Recipe</a>
+      {results_page && <a onClick={() => RecipeSaving.saveRecipe(recipe)}>Save Recipe</a>}
+      {!results_page && <a onClick={() => RecipeSaving.removeRecipe(recipe)}>Remove Frame Saved</a>}
 
       <div className="recipe-meta">
         <span><strong>Cuisine:</strong> {recipe.cuisine}</span>

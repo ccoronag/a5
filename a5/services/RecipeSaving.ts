@@ -30,22 +30,25 @@ export class RecipeSaving {
             RecipeSaving.userRecipes = Recipe.fromApiList(storedRecipes);
             // console.log(this.userRecipes);
         }
+        else {
+            RecipeSaving.userRecipes = await localforage.setItem("stored_recipes", RecipeSaving.userRecipes);
+        }
         
     }
 
     public static async saveRecipe(recipe: Recipe) {
-        if (this.userRecipes.find((item) => { item.id === recipe.id; }) !== undefined) {
+        if (RecipeSaving.userRecipes.find((item) => { return item.id === recipe.id; }) !== undefined) {
             alert("This recipe is already in your saved recipes!");
             return;
         }
-        this.userRecipes.push(recipe);
-        this.userRecipes = await localforage.setItem("stored_recipes", this.userRecipes);
+        RecipeSaving.userRecipes.push(recipe);
+        RecipeSaving.userRecipes = await localforage.setItem("stored_recipes", RecipeSaving.userRecipes);
     }
 
     public static async removeRecipe(recipe: Recipe) {
-        this.userRecipes = this.userRecipes.filter((item) => {
-            item.id !== recipe.id;
+        RecipeSaving.userRecipes = RecipeSaving.userRecipes.filter((item) => {
+            return item.id !== recipe.id;
         });
-        this.userRecipes = await localforage.setItem("stored_recipes", this.userRecipes);
+        RecipeSaving.userRecipes = await localforage.setItem("stored_recipes", RecipeSaving.userRecipes);
     }
 }
