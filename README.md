@@ -11,7 +11,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 - React
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
-
+Run "npm run dev" in the "a5" folder to serve the app. Run "npm install localforage" for local storage"
 
 
 3. How long, in hours, did it take you to complete this assignment?
@@ -26,10 +26,11 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 - https://www.w3schools.com/tags/tag_select.asp
 - https://react.dev/learn/updating-arrays-in-state
 - https://www.toptal.com/designers/htmlarrows/symbols/
+- https://localforage.github.io/localForage/
 
 Sample AI Queries:
-- "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js"
-- Google AI Overview Queries "How to __ in React" (ex. How to use useState hooks in React)
+- "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js", "component not rendering attribute from service react"
+- Google AI Overview Queries "How to __ in React" (ex. How to use useState hooks in React), "ion-storage equivalent in react"
 
 
 5. What classmates or other individuals did you consult as part of this assignment? What did you discuss?

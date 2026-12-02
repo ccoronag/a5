@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router'
 import './index.css'
 import App from './App.tsx'
 import Results from './Results.tsx'
+import Saves from './Saves.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -11,6 +12,7 @@ createRoot(document.getElementById('root')!).render(
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/results" element={<Results />} />
+        <Route path="/saved" element={<Saves />}/>
       </Routes>
     </BrowserRouter>
   </StrictMode>,
