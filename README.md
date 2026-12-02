@@ -29,7 +29,7 @@ Run "npm run dev" in the "a5" folder to serve the app. Run "npm install localfor
 - https://localforage.github.io/localForage/
 
 Sample AI Queries:
-- "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js", "component not rendering attribute from service react"
+- "how good is repiceapi.io", "free and cors enabled", "must be able to search by multiple ingredients", "fetch js", "component not rendering attribute from service react", "functions not properly checking for duplicates"
 - Google AI Overview Queries "How to __ in React" (ex. How to use useState hooks in React), "ion-storage equivalent in react"
 
 

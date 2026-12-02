@@ -68,7 +68,7 @@ useEffect(() => {
       {error && <p style={{ color: 'red' }}>Error: {error}</p>}
 
       {recipes.map((recipe) => (
-        <RecipeCard key={recipe.id} recipe={recipe} results_page={true}/>
+        <RecipeCard key={recipe.id} recipe={recipe} results_page={true} onDelete={null}/>
       ))}
     </div>
   );

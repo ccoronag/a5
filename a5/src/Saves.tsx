@@ -13,7 +13,13 @@ export default function Saves() {
         recipeStorage.initStorage().then(() => {
             setRecipes(RecipeSaving.userRecipes);
         });
+        
     }, []);
+
+    async function deleteCard(recipe: Recipe) {
+        await RecipeSaving.removeRecipe(recipe);
+        setRecipes(RecipeSaving.userRecipes);
+    }
 
     // setRecipes(recipeStorage.userRecipes);
 
@@ -21,7 +27,7 @@ export default function Saves() {
         <section>
             <h1>Your Saved Recipes</h1>
             {savedRecipes.map((recipe) => (
-                <RecipeCard key={recipe.id} recipe={recipe} results_page={false}/>
+                <RecipeCard key={recipe.id} recipe={recipe} results_page={false} onDelete={deleteCard}/>
             ))}
         </section>
     );

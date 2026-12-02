@@ -79,6 +79,42 @@
   margin-top: 0.35rem;
 }
 
+.save-button {
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+  background-color: #4a5568;
+  outline: 1px solid white;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.save-button:hover {
+  background-color: #0b8a4ac7;
+  outline: 1px solid #17663f;
+  color: white;
+}
+
+.remove-button {
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+  background-color: #4a5568;
+  outline: 1px solid white;
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.remove-button:hover {
+  background-color: rgba(155, 13, 13, 0.856);
+  outline: 1px solid #db1e1e;
+  color: white;
+}
+
 @media (max-width: 680px) {
   .recipe-details {
     grid-template-columns: 1fr;
