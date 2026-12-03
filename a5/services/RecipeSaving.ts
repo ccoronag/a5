@@ -43,6 +43,7 @@ export class RecipeSaving {
         }
         RecipeSaving.userRecipes.push(recipe);
         RecipeSaving.userRecipes = await localforage.setItem("stored_recipes", RecipeSaving.userRecipes);
+        alert("Recipe Saved!");
     }
 
     public static async removeRecipe(recipe: Recipe) {

@@ -4,8 +4,8 @@ export class Recipe {
     description;
     difficulty;
     cuisine;
-    prepTime;
-    cookTime;
+    prep_time;
+    cook_time;
     instructions;
     ingredients;
 
@@ -15,14 +15,14 @@ export class Recipe {
         this.description = data.description;
         this.difficulty = data.difficulty;
         this.cuisine = data.cuisine;
-        this.prepTime = data.prep_time;
-        this.cookTime = data.cook_time;
+        this.prep_time = data.prep_time;
+        this.cook_time = data.cook_time;
         this.instructions = data.instructions || [];
         this.ingredients = data.ingredients || [];
     }
 
     get totalTime() {
-        return (this.prepTime || 0) + (this.cookTime || 0);
+        return (Number(this.prep_time) || 0) + (Number(this.cook_time) || 0);
     }
 
     get formattedIngredients() {
