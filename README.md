@@ -70,10 +70,10 @@ In a couple of sentences each, describe your app's ...
 
 ### Part 3: Advanced feature
 11. What advanced feature did your app implement? In **about a paragraph**, describe the feature, making sure to justify how it meaningfully impacts the user experience.
-- Our app utlizes two of the advance features, fetching api data and backing up logged data. We used a public recipe finder api which takes in various types of parameters. This api serves as the core of our application as the user can filter the parameters and view the results of the api call. We also used device storage to allow the user to save recipes they would to try and make them easily accessible. 
+- Our app utlizes two of the advance features, fetching api data and backing up logged data. We used a public recipe finder api (RecipeAPI) which takes in various types of parameters. This api serves as the core of our application as the user can filter the parameters and view the results of the api call. We also used device storage to allow the user to save recipes they would to try and make them easily accessible. 
 
 
 ### Part 4: Design & accessibility
 12. In about a paragraph, describe the design or accessibility principle that your app demonstrates, making sure to justify both **WHY that principle mattered** to prioritize for your app specifically, and HOW that principle is demonstrated in your app's functionality.
-- We chose to focus on our application being reponsive to multiple devices and resolutions. This was achieved through our CSS styling with @media rules that reformat the page in certain resolutions. We viewed this design prinicple as the most impactful for our app as it tailor to a more casual audience that what to find a recipe quickly whehter it be while at the grocery store on their phone or on their laptop before heading home. 
+- We chose to focus on our application being responsive to multiple devices and resolutions. This was achieved through our CSS styling with @media rules that reformat the page in certain resolutions. We viewed this design principle as the most impactful for our app as it tailors to a more casual audience that want to find recipes quickly, whether it be at the grocery store on their phone or on their laptop before heading home from work. 
 
