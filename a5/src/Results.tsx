@@ -34,15 +34,15 @@ useEffect(() => {
 
         const url = `https://recipeapi.io/api/v1/recipes?${params.toString()}`;
 
-        // const response = await fetch(url, {
-        //   method: 'GET',
-        //   headers: {
-        //     'Authorization': `Bearer ${API_KEY}`,
-        //     'Content-Type': 'application/json',
-        //   },
-        // });
+        const response = await fetch(url, {
+          method: 'GET',
+          headers: {
+            'Authorization': `Bearer ${API_KEY}`,
+            'Content-Type': 'application/json',
+          },
+        });
 
-        const response = await fetch('/mock-data.json') // replace with commented code above for demo/submission
+        // const response = await fetch('/mock-data.json') // replace with commented code above for demo/submission
 
         if (!response.ok) {
           throw new Error(`Request failed with status ${response.status}`);
@@ -62,7 +62,6 @@ useEffect(() => {
   
   return (
     <div>
-      <p>Params: {cuisine}|{difficulty}|{ingredients}</p>
       <h1>Recipes</h1>
       {loading && <p>Loading recipes...</p>}
       {error && <p style={{ color: 'red' }}>Error: {error}</p>}
