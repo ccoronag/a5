@@ -12,6 +12,7 @@ Note: the README template uses the word "app" to mean the "website" OR "mobile a
 
 2. How can we run your app? Let us know any packages that need to be installed, what folder to start in, and either what file to open or what command(s) to run.
 - Run "npm run dev" in the "a5" folder to serve the app. Run "npm install localforage" for local storage"
+- For API: paste the ".env" file that was included in the zip submission into the "a5" folder to enable the API. Alternatively there is mock-data.json, which can be used by commenting lines 37-43 in Results.tsx and uncommenting line 45.
 
 
 3. How long, in hours, did it take you to complete this assignment?
